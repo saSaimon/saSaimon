@@ -15,6 +15,9 @@ I work across manual and automated QA, AI evaluation, web and mobile application
 | [AI quality and reliability](https://sasaimon.github.io/engineering/) | [AI Reliability Lab](https://github.com/saSaimon/ai-reliability-lab): RAG evaluation, tenant isolation, tool authorization, fault injection and genuine local-model experiments. |
 | [Autonomous QA orchestration](https://sasaimon.github.io/projects/orchestrator.html) | [Agentic QA Lab](https://github.com/saSaimon/agentic-qa-lab) and [Mobility QA Orchestrator](https://github.com/saSaimon/qa-career-evidence/tree/main/mobility-orchestrator): ticket-driven test plans, actual HTTP execution and independent state assertions. |
 | [Professional project case studies](https://sasaimon.github.io/#work) | Mobile AI, IoT, mobility, SaaS, web and enterprise QA; contributions and publicly shareable evidence. |
+| [Document Intelligence QA](https://sasaimon.github.io/projects/document-intelligence-qa.html) | [Real OCR evaluation](https://github.com/saSaimon/document-intelligence-qa): 216 cases; candidate replay improved from 183 to 202 strict passes; remaining failures block release. |
+| [Locator Recovery QA](https://sasaimon.github.io/projects/locator-recovery-qa.html) | [Scriptless-style safe recovery](https://github.com/saSaimon/locator-recovery-qa): 260/260 actual local and hosted Playwright cases, with independent state and unsafe-mutation guards. |
+| [SupportOps Quality Lab](https://sasaimon.github.io/projects/support-ops-quality-lab.html) | [Technical support and delivery](https://github.com/saSaimon/support-ops-quality-lab): 223 contract cases, 7 actual HTTP incident checks, sample incident plan, PRD and release gate. |
 
 Independent demos use synthetic records; employer repositories and confidential evidence are not published. Exact execution scope and limitations are documented in the corresponding reports.
 
