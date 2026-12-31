@@ -5,7 +5,7 @@ Chattogram, Bangladesh · Open to worldwide remote opportunities
 
 I work across manual and automated QA, AI evaluation, web and mobile applications, REST APIs, performance testing and connected devices. I have 8+ years of software quality experience, including leading teams of up to ten people, project coordination, product ownership and technical support.
 
-[**Explore my complete portfolio →**](https://sasaimon.github.io/)
+[**Explore my complete portfolio →**](https://sasaimon.github.io/) · [Verified test evidence directory](https://sasaimon.github.io/evidence/)
 
 ## Selected work
 
@@ -18,6 +18,7 @@ I work across manual and automated QA, AI evaluation, web and mobile application
 | [Document Intelligence QA](https://sasaimon.github.io/projects/document-intelligence-qa.html) | [Real OCR evaluation](https://github.com/saSaimon/document-intelligence-qa): 216 cases; candidate replay improved from 183 to 202 strict passes; remaining failures block release. |
 | [Locator Recovery QA](https://sasaimon.github.io/projects/locator-recovery-qa.html) | [Scriptless-style safe recovery](https://github.com/saSaimon/locator-recovery-qa): 260/260 actual local and hosted Playwright cases, with independent state and unsafe-mutation guards. |
 | [SupportOps Quality Lab](https://sasaimon.github.io/projects/support-ops-quality-lab.html) | [Technical support and delivery](https://github.com/saSaimon/support-ops-quality-lab): 223 contract cases, 7 actual HTTP incident checks, sample incident plan, PRD and release gate. |
+| [Meeting Notes Quality Lab](https://sasaimon.github.io/projects/meeting-notes-quality-lab.html) | [Grounded meeting-note evaluation](https://github.com/saSaimon/meeting-notes-quality-lab): 293 deterministic cases, 210 HTTP steps, separate actual local-model failures. |
 
 Independent demos use synthetic records; employer repositories and confidential evidence are not published. Exact execution scope and limitations are documented in the corresponding reports.
 
