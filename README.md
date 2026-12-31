@@ -20,12 +20,14 @@ I work across manual and automated QA, AI evaluation, web and mobile application
 | [SupportOps Quality Lab](https://sasaimon.github.io/projects/support-ops-quality-lab.html) | [Technical support and delivery](https://github.com/saSaimon/support-ops-quality-lab): 223 contract cases, 7 actual HTTP incident checks, sample incident plan, PRD and release gate. |
 | [Meeting Notes Quality Lab](https://sasaimon.github.io/projects/meeting-notes-quality-lab.html) | [Grounded meeting-note evaluation](https://github.com/saSaimon/meeting-notes-quality-lab): 293 deterministic cases, 210 HTTP steps, separate actual local-model failures. |
 | [Secure SaaS Quality Gate](https://sasaimon.github.io/projects/secure-saas-quality-gate.html) | [Defensive security learning sample](https://github.com/saSaimon/secure-saas-quality-gate): 246 local synthetic contracts and eight deliberately injected fault families. Not a professional security credential. |
+| [Microservice Quality Lab](https://sasaimon.github.io/projects/microservice-quality-lab.html) | [Independent service integration](https://github.com/saSaimon/microservice-quality-lab): 225 actual standalone cases, separate hosted Docker Compose and disposable Kubernetes smoke evidence (6/6 each); not prior professional infrastructure work. |
 
 Independent demos use synthetic records; employer repositories and confidential evidence are not published. Exact execution scope and limitations are documented in the corresponding reports.
 
 ## Professional profiles
 
 - [QA Leadership & Quality Strategy](https://sasaimon.github.io/qa-leadership/)
+- [Manual QA & Exploratory Testing](https://sasaimon.github.io/manual-qa/) · [Actual independent work sample](https://github.com/saSaimon/manual-qa-work-sample)
 - [Project Manager & Scrum Master](https://sasaimon.github.io/project-management/) · [Delivery planning simulation](https://github.com/saSaimon/delivery-planning-lab)
 - [Product Manager & Product Owner](https://sasaimon.github.io/product-management/) · [Product discovery work sample](https://github.com/saSaimon/product-discovery-lab)
 - [Technical Support Engineer](https://sasaimon.github.io/technical-support/)
