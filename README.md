@@ -19,13 +19,15 @@ I work across manual and automated QA, AI evaluation, web and mobile application
 | [Locator Recovery QA](https://sasaimon.github.io/projects/locator-recovery-qa.html) | [Scriptless-style safe recovery](https://github.com/saSaimon/locator-recovery-qa): 260/260 actual local and hosted Playwright cases, with independent state and unsafe-mutation guards. |
 | [SupportOps Quality Lab](https://sasaimon.github.io/projects/support-ops-quality-lab.html) | [Technical support and delivery](https://github.com/saSaimon/support-ops-quality-lab): 223 contract cases, 7 actual HTTP incident checks, sample incident plan, PRD and release gate. |
 | [Meeting Notes Quality Lab](https://sasaimon.github.io/projects/meeting-notes-quality-lab.html) | [Grounded meeting-note evaluation](https://github.com/saSaimon/meeting-notes-quality-lab): 293 deterministic cases, 210 HTTP steps, separate actual local-model failures. |
+| [Secure SaaS Quality Gate](https://sasaimon.github.io/projects/secure-saas-quality-gate.html) | [Defensive security learning sample](https://github.com/saSaimon/secure-saas-quality-gate): 246 local synthetic contracts and eight deliberately injected fault families. Not a professional security credential. |
 
 Independent demos use synthetic records; employer repositories and confidential evidence are not published. Exact execution scope and limitations are documented in the corresponding reports.
 
 ## Professional profiles
 
-- [Project Manager & Scrum Master](https://sasaimon.github.io/project-management/)
-- [Product Manager & Product Owner](https://sasaimon.github.io/product-management/)
+- [QA Leadership & Quality Strategy](https://sasaimon.github.io/qa-leadership/)
+- [Project Manager & Scrum Master](https://sasaimon.github.io/project-management/) · [Delivery planning simulation](https://github.com/saSaimon/delivery-planning-lab)
+- [Product Manager & Product Owner](https://sasaimon.github.io/product-management/) · [Product discovery work sample](https://github.com/saSaimon/product-discovery-lab)
 - [Technical Support Engineer](https://sasaimon.github.io/technical-support/)
 - [Research & academic work](https://sasaimon.github.io/research/) · [Certifications](https://sasaimon.github.io/certifications/)
 
