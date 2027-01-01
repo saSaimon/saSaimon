@@ -5,7 +5,7 @@ Chattogram, Bangladesh · Open to worldwide remote opportunities
 
 I work across manual and automated QA, AI evaluation, web and mobile applications, REST APIs, performance testing and connected devices. I have 8+ years of software quality experience, including leading teams of up to ten people, project coordination, product ownership and technical support.
 
-[**Explore my complete portfolio →**](https://sasaimon.github.io/) · [Verified test evidence directory](https://sasaimon.github.io/evidence/)
+[**Explore my complete portfolio →**](https://sasaimon.github.io/) · [Verified test evidence directory](https://sasaimon.github.io/evidence/) · [Hiring overview: seven role portfolios](https://sasaimon.github.io/roles/)
 
 ## Selected work
 
@@ -28,6 +28,8 @@ I work across manual and automated QA, AI evaluation, web and mobile application
 Independent demos use synthetic records; employer repositories and confidential evidence are not published. Exact execution scope and limitations are documented in the corresponding reports.
 
 ## Professional profiles
+
+[Start with the role-specific evidence guide](https://sasaimon.github.io/roles/): three concise public proof links per role, plus a printable summary.
 
 - [QA Leadership & Quality Strategy](https://sasaimon.github.io/qa-leadership/) · [Evidence-based release decision](https://sasaimon.github.io/roles/work-samples/quality-release-decision/)
 - [Manual QA & Exploratory Testing](https://sasaimon.github.io/manual-qa/) · [Actual independent work sample](https://github.com/saSaimon/manual-qa-work-sample)
